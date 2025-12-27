@@ -20,3 +20,17 @@ versioning, traceability, and idempotency.
 - Transaction Events
 - Operational Events
 - System Events
+
+## Transaction Events
+- OrderPlaced
+- PaymentCompleted
+- RefundIssued
+
+## Operational Events
+- ShipmentCreated
+- DeliveryDelayed
+
+## System Events
+- PartnerApiFailure
+- RetryExceeded
+
